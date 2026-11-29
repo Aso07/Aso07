@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="180" viewBox="0 0 380 180" role="img" aria-labelledby="t d">
-  <title id="t">AGRO-SHIELD: Farmer & Buyer Marketplace</title>
+  <title id="t">AGRO-SHIELD: Farmer &amp; Buyer Marketplace</title>
   <desc id="d">Marketplace connecting farmers with buyers, AI crop diagnosis.</desc>
   <defs>
     <!-- Green/lime gradient background -->
@@ -26,7 +26,7 @@
   </g>
   <!-- Project name - green text -->
   <text x="60" y="40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#22C55E">
-    AGRO-SHIELD: Farmer & Buyer Marketplace
+    AGRO-SHIELD: Farmer &amp; Buyer Marketplace
     <animate attributeName="opacity" values="1;0.95;1" dur="2s" repeatCount="indefinite"/>
   </text>
   <!-- 1-line description -->
