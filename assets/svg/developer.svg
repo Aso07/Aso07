@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="130" viewBox="0 0 120 130" role="img" aria-label="Professional developer at work">
+  <title>Professional developer at work</title>
+  <defs>
+    <!-- Laptop screen glow filter -->
+    <filter id="screenGlow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <!-- Coffee steam filter -->
+    <filter id="steamGlow">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- Head -->
+  <circle cx="60" cy="35" r="22" fill="#F5C451" stroke="#1E293B" stroke-width="2"/>
+  <!-- Hair -->
+  <path d="M30 25 Q35 15 60 10 Q85 15 90 25 Q85 35 60 40 Q35 35 30 35 Z" fill="#1E293B"/>
+  <!-- Eyes -->
+  <circle cx="54" cy="33" r="3" fill="#1E293B"/>
+  <circle cx="66" cy="33" r="3" fill="#1E293B"/>
+  <!-- Glasses -->
+  <rect x="44" y="30" width="12" height="10" rx="2" fill="#EDF2F7" stroke="#A0AEC0" stroke-width="1"/>
+  <!-- Torso -->
+  <rect x="40" y="65" width="40" height="50" rx="8" fill="#1E293B"/>
+  <!-- Arms -->
+  <g id="left-arm">
+    <line x1="45" y1="75" x2="30" y2="95" stroke="#1E293B" stroke-width="3"/>
+    <animateTransform attributeName="transform" type="translate" values="0,0; -5,0; 5,0; 0,0" dur="0.8s" repeatCount="indefinite" begin="0s"/>
+  </g>
+  <g id="right-arm">
+    <line x1="80" y1="75" x2="95" y2="95" stroke="#1E293B" stroke-width="3"/>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 5,0; -5,0; 0,0" dur="0.8s" repeatCount="indefinite" begin="0.1s"/>
+  </g>
+  <!-- Laptop base -->
+  <rect x="35" y="95" width="50" height="15" rx="3" fill="#1E293B"/>
+  <!-- Laptop screen with glowing code lines -->
+  <rect x="38" y="55" width="44" height="30" rx="4" fill="#0F172A" filter="url(#screenGlow)"/>
+  <!-- Code lines on screen (moving) -->
+  <g id="code-lines" transform="translate(38, 55)">
+    <line x1="0" y1="0" x2="44" y2="2" stroke="#10B981" stroke-width="1"/>
+    <line x1="0" y1="8" x2="44" y2="10" stroke="#10B981" stroke-width="1"/>
+    <line x1="0" y1="16" x2="44" y2="18" stroke="#10B981" stroke-width="1"/>
+    <line x1="0" y1="24" x2="44" y2="26" stroke="#10B981" stroke-width="1"/>
+    <animateTransform attributeName="transform" type="translate" values="0,0; -20,0; 20,0; 0,0" dur="3s" repeatCount="indefinite" begin="0s"/>
+  </g>
+  <!-- Coffee cup -->
+  <ellipse cx="90" cy="85" rx="18" ry="12" fill="#8B5CF6" opacity="0.9"/>
+  <ellipse cx="90" cy="75" rx="20" ry="8" fill="#F5C451" opacity="0.7"/>
+  <!-- Coffee steam with animated opacity -->
+  <g id="steam" transform="translate(85, 55)">
+    <path d="M85 55 Q85 45 88 40 Q90 42 92 45 Q90 48 88 50 Q86 52 85 55 Z" fill="#FFFFFF">
+      <animate attributeName="opacity" values="0.8;0.3;0.8" dur="3s" repeatCount="indefinite" begin="0s"/>
+    </path>
+    <path d="M84 50 Q84 38 86 35 Q88 37 90 40 Q88 42 86 44 Q84 46 84 50 Z" fill="#FFFFFF">
+      <animate attributeName="opacity" values="0.6;0.2;0.6" dur="3.5s" repeatCount="indefinite" begin="0.2s"/>
+    </path>
+  </g>
+</svg>

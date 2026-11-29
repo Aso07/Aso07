@@ -3,48 +3,48 @@
   <title id="t">DevQuest: Living Campus Dashboard</title>
   <desc id="d">Real-time living campus dashboard for L2E fellows.</desc>
   <defs>
-    <!-- Purple/fuchsia gradient background -->
-    <linearGradient id="gradDev" x1="0" y1="0" x2="0" y2="1">
+    <!-- Purple/fuchsia gradient for glass effect -->
+    <linearGradient id="gradCardD" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#8B5CF6"/>
       <stop offset="1" stop-color="#D946EF"/>
     </linearGradient>
-    <filter id="glowDev">
+    <filter id="glowD">
       <feGaussianBlur stdDeviation="2" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
-  <!-- Background rounded rect -->
-  <rect x="0" y="0" width="380" height="180" rx="12" fill="url(#gradDev)"/>
+  <!-- Glassmorphic background rect -->
+  <rect x="0" y="0" width="380" height="180" rx="12" fill="url(#gradCardD)" opacity="0.8"/>
   <!-- Animated glowing border -->
   <rect x="0.5" y="0.5" width="379" height="179" rx="11.5" fill="none" stroke="#8B5CF6" stroke-width="2">
     <animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="4s" repeatCount="indefinite"/>
   </rect>
-  <!-- Floating project icon (purple circle) -->
+  <!-- Floating project icon -->
   <g transform="translate(30, 30)">
-    <circle cx="0" cy="0" r="16" fill="#F8FAFC" stroke="#8B5CF6" stroke-width="2"/>
-    <animateTransform attributeName="transform" type="translate" values="0,0; -8,0; 8,0; 0,0" dur="3s" repeatCount="indefinite"/>
+    <circle cx="0" cy="0" r="14" fill="#F8FAFC" stroke="#8B5CF6" stroke-width="2"/>
+    <animateTransform attributeName="transform" type="translate" values="0,0; -6,0; 6,0; 0,0" dur="3s" repeatCount="indefinite"/>
   </g>
-  <!-- Project name - purple text -->
-  <text x="60" y="40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#8B5CF6">
+  <!-- Project name -->
+  <text x="60" y="42" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#8B5CF6">
     DevQuest: Living Campus Dashboard
     <animate attributeName="opacity" values="1;0.95;1" dur="2s" repeatCount="indefinite"/>
   </text>
   <!-- 1-line description -->
-  <text x="60" y="70" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#64748B">
+  <text x="60" y="72" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#64748B">
     Real-time living campus dashboard for L2E fellows. Planned: auth, quest board, guilds, skill trees.
     <animate attributeName="opacity" values="0.8;1" dur="3s" begin="0.5s" repeatCount="indefinite"/>
   </text>
   <!-- Tech stack pills -->
-  <g transform="translate(60, 110)">
-    <rect x="0" y="0" width="50" height="18" rx="4" fill="#8B5CF6"/>
-    <text x="25" y="14" font-family="Courier New, monospace" font-size="9" fill="#F8FAFC" text-anchor="middle">Go</text>
+  <g transform="translate(60, 115)">
+    <rect x="0" y="0" width="52" height="20" rx="4" fill="#8B5CF6"/>
+    <text x="26" y="16" font-family="Courier New, monospace" font-size="9" fill="#F8FAFC" text-anchor="middle">Go</text>
   </g>
-  <g transform="translate(120, 110)">
-    <rect x="0" y="0" width="50" height="18" rx="4" fill="#D946EF"/>
-    <text x="25" y="14" font-family="Courier New, monospace" font-size="9" fill="#F8FAFC" text-anchor="middle">Supabase</text>
+  <g transform="translate(125, 115)">
+    <rect x="0" y="0" width="52" height="20" rx="4" fill="#D946EF"/>
+    <text x="26" y="16" font-family="Courier New, monospace" font-size="9" fill="#F8FAFC" text-anchor="middle">Supabase</text>
   </g>
-  <g transform="translate(190, 110)">
-    <rect x="0" y="0" width="50" height="18" rx="4" fill="#8B5CF6"/>
-    <text x="25" y="14" font-family="Courier New, monospace" font-size="9" fill="#F8FAFC" text-anchor="middle">Tailwind</text>
+  <g transform="translate(190, 115)">
+    <rect x="0" y="0" width="52" height="20" rx="4" fill="#8B5CF6"/>
+    <text x="26" y="16" font-family="Courier New, monospace" font-size="9" fill="#F8FAFC" text-anchor="middle">Tailwind</text>
   </g>
 </svg>

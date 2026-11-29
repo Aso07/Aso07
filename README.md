@@ -14,11 +14,20 @@
 
 ## About Me
 
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="120">
+      <img src="assets/svg/developer.svg" width="110" height="110" alt="Developer"/>
+    </td>
+    <td valign="top" width="20">
+      <br/>
+    </td>
+    <td valign="top">
 I'm **Agene Sunday Okoh**, a freelance software engineer and fellow of the **Learn2Earn Nigeria (L2E)** programme, Otukpo Campus. I work AI-native: I use AI as leverage to design, build and ship dependable software, with **Go** as my main language and Python, TypeScript, React and Rust alongside it.
 
-![Cartoon operator](assets/svg/laptop-operator.svg)
-
 I like building tools that people actually use: learning platforms for fellow learners, marketplaces for farmers, and command-line utilities written from scratch. I also hold a B.A. in Philosophy, which is where my habit of breaking problems down before writing code comes from.
+
+<br/>
 
 ```go
 package main
@@ -49,6 +58,13 @@ func main() {
 	me.Deploy()
 }
 ```
+
+<br/>
+    </td>
+  </tr>
+</table>
+
+<br/>
 
 ## Tech Stack
 
