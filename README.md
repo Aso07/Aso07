@@ -76,18 +76,3 @@ I build tools people actually use: learning platforms, farmer marketplaces, and 
 
 <br/>
 
-**ASCII Art Engine: Command-Line Rendering Tool** (team project)
-A CLI and web tool that renders styled ASCII art from text, built from scratch with no external art libraries. Renders text with bitmap banner files. `--output=<file>` writes results to disk. `--color=<color>` applies ANSI colouring. `--align=<type>` aligns output in the terminal. Also served over HTTP with Go's net/http. Structured as an internal package with tests per function.
-
-**go-reloaded: Text Transformation Tool**
-A Go CLI that fixes and transforms text automatically. Converts hex and binary numbers to decimal. Applies case commands (upper, lower, capitalize). Fixes punctuation spacing, normalizes quotes and corrects a / an.
-
-<br/>
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=asobuilds&theme=radical&hide_border=true&show_icons=true)](https://github.com/asobuilds)
-
-<br/>
-
-<footer style="text-align: center; margin-top: 40px; color: #64748B; font-size: 0.8rem;">
-  © 2025 ASO BUILDS · Software Programmer · AI Native · Solution Builder
-</footer>
