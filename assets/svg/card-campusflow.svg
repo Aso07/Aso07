@@ -1,50 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="380" height="180" viewBox="0 0 380 180" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="220" viewBox="0 0 500 220" role="img" aria-labelledby="t d">
   <title id="t">CampusFlow: Helpdesk Ticket Manager</title>
   <desc id="d">Python command-line helpdesk ticket manager, 6-hour sprint.</desc>
   <defs>
-    <!-- Amber/yellow-orange gradient for glass effect -->
-    <linearGradient id="gradCardF" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#F59E0B"/>
-      <stop offset="1" stop-color="#FBBF24"/>
+    <!-- Amber theme gradient -->
+    <linearGradient id="gradCampusFlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#fbbf24"/>
     </linearGradient>
-    <filter id="glowF">
+    <filter id="borderGlow">
       <feGaussianBlur stdDeviation="2" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
   <!-- Glassmorphic background rect -->
-  <rect x="0" y="0" width="380" height="180" rx="12" fill="url(#gradCardF)" opacity="0.8"/>
+  <rect x="0" y="0" width="500" height="220" rx="16" fill="url(#gradCampusFlow)" opacity="0.8"/>
   <!-- Animated glowing border -->
-  <rect x="0.5" y="0.5" width="379" height="179" rx="11.5" fill="none" stroke="#F59E0B" stroke-width="2">
-    <animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="4s" repeatCount="indefinite"/>
+  <rect x="0.5" y="0.5" width="499" height="219" rx="15.5" fill="none" stroke="#f59e0b" stroke-width="2">
+    <animate attributeName="stroke-opacity" values="0.4;1;0.4" dur="3s" repeatCount="indefinite"/>
   </rect>
-  <!-- Floating project icon -->
-  <g transform="translate(30, 30)">
-    <circle cx="0" cy="0" r="14" fill="#F8FAFC" stroke="#F59E0B" stroke-width="2"/>
-    <animateTransform attributeName="transform" type="translate" values="0,0; -6,0; 6,0; 0,0" dur="3s" repeatCount="indefinite"/>
-  </g>
-  <!-- Project name -->
-  <text x="60" y="42" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F59E0B">
+  <!-- Project name with color animation -->
+  <text x="50" y="45" font-family="Segoe UI, system-ui, -apple-serif, sans-serif" font-size="28" font-weight="700" fill="#fff">
     CampusFlow: Helpdesk Ticket Manager
-    <animate attributeName="opacity" values="1;0.95;1" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="fill" values="#fff;#f59e0b;#fff" dur="3s" repeatCount="indefinite"/>
   </text>
-  <!-- 1-line description -->
-  <text x="60" y="72" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#64748B">
-    Python command-line helpdesk ticket manager. Built in 6-hour, two-engineer sprint.
-    <animate attributeName="opacity" values="0.8;1" dur="3s" begin="0.5s" repeatCount="indefinite"/>
+  <!-- 3-line description with fade -->
+  <text x="50" y="85" font-family="Segoe UI, system-ui, -apple-serif, sans-serif" font-size="14" fill="#94a3b8">
+    Python command-line helpdesk ticket manager. Built in 6-hour, two-engineer sprint. Ticket creation, input validation, priority engine and the matching tests. Worked in GitHub issues, feature branches and pull-request reviews.
+    <animate attributeName="opacity" values="0.8;1" dur="2s" begin="0.5s" repeatCount="indefinite"/>
   </text>
-  <!-- Tech stack pills -->
-  <g transform="translate(60, 115)">
-    <rect x="0" y="0" width="52" height="20" rx="4" fill="#F59E0B"/>
-    <text x="26" y="16" font-family="Courier New, monospace" font-size="9" fill="#F8FAFC" text-anchor="middle">Python</text>
+  <!-- Floating ticket icon -->
+  <g transform="translate(50, 130)">
+    <path d="M25 4 L25 22 L45 22 L45 4 Z M35 12 Q35 18 45 18 Q45 22 35 22 M25 12 Q25 16 35 16 Q35 22 25 22 M10 10 Q 5 5 10 0 Q 15 5 15 10 Z M40 10 Q 45 5 50 10 Q 55 5 55 10 Q 55 15 40 15 Q 35 15 30 10 Z M15 25 Q 20 30 25 30 Q 30 30 25 25 Z M30 40 Q 35 45 40 45 Q 40 45 35 40 Z" fill="#fff" stroke="#f59e0b" stroke-width="1.5">
+      <animateTransform attributeName="transform" type="translate" values="0,0; -4,0; 4,0; 0,0" dur="2.8s" repeatCount="indefinite" begin="0s"/>
+    </path>
   </g>
-  <g transform="translate(125, 115)">
-    <rect x="0" y="0" width="52" height="20" rx="4" fill="#FBBF24"/>
-    <text x="26" y="16" font-family="Courier New, monospace" font-size="9" fill="#F8FAFC" text-anchor="middle">GitHub</text>
+  <!-- Tech pills -->
+  <g transform="translate(50, 175)">
+    <rect x="0" y="0" width="45" height="22" rx="3" fill="#f59e0b"/>
+    <text x="22.5" y="15" font-family="Courier New, monospace" font-size="10" fill="#fff" text-anchor="middle">Python</text>
   </g>
-  <g transform="translate(190, 115)">
-    <rect x="0" y="0" width="52" height="20" rx="4" fill="#F59E0B"/>
-    <text x="26" y="16" font-family="Courier New, monospace" font-size="9" fill="#F8FAFC" text-anchor="middle">unittest</text>
+  <g transform="translate(115, 175)">
+    <rect x="0" y="0" width="50" height="22" rx="3" fill="#f59e0b"/>
+    <text x="25" y="15" font-family="Courier New, monospace" font-size="10" fill="#fff" text-anchor="middle">GitHub</text>
+  </g>
+  <g transform="translate(170, 175)">
+    <rect x="0" y="0" width="55" height="22" rx="3" fill="#f59e0b"/>
+    <text x="27.5" y="15" font-family="Courier New, monospace" font-size="10" fill="#fff" text-anchor="middle">unittest</text>
   </g>
 </svg>

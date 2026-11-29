@@ -4,9 +4,10 @@
 
 <br/>
 
-<a href="mailto:agenesunday143@gmail.com"><font color="#F5C451">Email Me</font></a>
-<a href="https://agene-okoh.vercel.app/"><font color="#34D399">Portfolio</font></a>
-<a href="https://github.com/asobuilds?tab=repositories"><font color="#F5C451">Repositories</font></a>
+<!-- Clickable Shields.io badges -->
+<a href="mailto:agenesunday143@gmail.com"><img src="https://img.shields.io/badge/Email-Me-3b82f6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me"/></a>
+<a href="https://asobuilds.dev/"><img src="https://img.shields.io/badge/Portfolio-8b5cf6?style=for-the-badge&logo=globe&logoColor=white" alt="Portfolio"/></a>
+<a href="https://github.com/asobuilds?tab=repositories"><img src="https://img.shields.io/badge/Repositories-10b981?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
 
 </div>
 
@@ -14,10 +15,11 @@
 
 ## About Me
 
+<!-- HTML table with mascot on left, text on right -->
 <table align="center">
   <tr>
-    <td align="center" valign="top" width="120">
-      <img src="assets/svg/developer.svg" width="110" height="110" alt="Developer"/>
+    <td align="center" valign="top" width="150">
+      <img src="assets/svg/mascot.svg" width="140" height="140" alt="Mascot"/>
     </td>
     <td valign="top" width="20">
       <br/>
@@ -94,16 +96,16 @@ func main() {
 
 <table align="center">
   <tr>
-    <td align="center"><img src="assets/svg/card-nativity.svg" width="380" height="180" alt="Nativity Guard"/></td>
-    <td align="center"><img src="assets/svg/card-codestudy.svg" width="380" height="180" alt="L2E CodeStudy"/></td>
+    <td align="center"><img src="assets/svg/card-nativity.svg" width="500" height="220" alt="Nativity Guard"/></td>
+    <td align="center"><img src="assets/svg/card-codestudy.svg" width="500" height="220" alt="L2E CodeStudy"/></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/svg/card-agro.svg" width="380" height="180" alt="AGRO-SHIELD"/></td>
-    <td align="center"><img src="assets/svg/card-wellness.svg" width="380" height="180" alt="Student Wellness"/></td>
+    <td align="center"><img src="assets/svg/card-agro.svg" width="500" height="220" alt="AGRO-SHIELD"/></td>
+    <td align="center"><img src="assets/svg/card-wellness.svg" width="500" height="220" alt="Student Wellness"/></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/svg/card-devquest.svg" width="380" height="180" alt="DevQuest"/></td>
-    <td align="center"><img src="assets/svg/card-campusflow.svg" width="380" height="180" alt="CampusFlow"/></td>
+    <td align="center"><img src="assets/svg/card-devquest.svg" width="500" height="220" alt="DevQuest"/></td>
+    <td align="center"><img src="assets/svg/card-campusflow.svg" width="500" height="220" alt="CampusFlow"/></td>
   </tr>
 </table>
 
@@ -117,7 +119,7 @@ A Go CLI that fixes and transforms text automatically. Converts hex and binary n
 
 <br/>
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=asobuilds&theme=dark&hide_border=true&show_icons=true&count_private=false)](https://github.com/asobuilds)
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=asobuilds&theme=radical&hide_border=true&show_icons=true)](https://github.com/asobuilds)
 
 <br/>
 

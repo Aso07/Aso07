@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" aria-label="Friendly developer robot mascot">
+  <title>Friendly developer robot mascot</title>
+  <defs>
+    <!-- Body glow filter -->
+    <filter id="bodyGlow">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <!-- Eye blink animation -->
+    <animate id="eyeBlink" attributeName="opacity" values="1;0;1" dur="3s" repeatCount="indefinite" begin="0s"/>
+  </defs>
+  <!-- Head -->
+  <circle cx="75" cy="70" r="55" fill="#0f172a" stroke="#10b981" stroke-width="3"/>
+  <!-- Face gradient -->
+  <radialGradient id="faceGrad" cx="75" cy="70" r="30">
+    <stop offset="0" stop-color="#1e1b4b"/>
+    <stop offset="1" stop-color="#0f172a"/>
+  </radialGradient>
+  <circle cx="75" cy="70" r="40" fill="url(#faceGrad)"/>
+  <!-- Eyes -->
+  <circle cx="60" cy="62" r="8" fill="#1e293b"/>
+  <circle cx="90" cy="62" r="8" fill="#1e293b"/>
+  <!-- Eye blink animation applied to both eyes -->
+  <set attributeName="r" to="0" dur="0.5s" fill="freeze" repeatCount="indefinite"/>
+  <!-- Eyebrows -->
+  <path d="M55 58 Q 45 55 60 60" stroke="#10b981" stroke-width="2" fill="none"/>
+  <path d="M95 58 Q 105 55 100 60" stroke="#10b981" stroke-width="2" fill="none"/>
+  <!-- Nose -->
+  <circle cx="75" cy="78" r="3" fill="#10b981"/>
+  <!-- Mouth/smile -->
+  <path d="M65 85 Q 75 90 85 85" stroke="#10b981" stroke-width="2" fill="none"/>
+  <!-- Body/hoodie -->
+  <path d="M 30 95 Q 50 95 70 95 T 120 95 Q 130 95 150 95 T 150 120 130 120 Q 120 120 100 120 Z" fill="#1e1b4b" stroke="#10b981" stroke-width="2" filter="url(#bodyGlow)"/>
+  <!-- Hands (waving) -->
+  <path d="M 35 110 Q 40 100 45 110" stroke="#10b981" stroke-width="3" fill="none"/>
+  <path d="M 115 110 Q 110 100 105 110" stroke="#10b981" stroke-width="3" fill="none"/>
+  <!-- Antenna -->
+  <line x1="70" y1="30" x2="70" y2="10" stroke="#f59e0b" stroke-width="2"/>
+  <line x1="80" y1="30" x2="80" y2="10" stroke="#f59e0b" stroke-width="2"/>
+  <circle cx="70" cy="8" r="3" fill="#f59e0b"/>
+  <circle cx="80" cy="8" r="3" fill="#f59e0b"/>
+</svg>
