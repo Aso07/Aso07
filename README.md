@@ -15,56 +15,14 @@
 
 ## About Me
 
-<!-- HTML table with mascot on left, text on right -->
-<table align="center">
-  <tr>
-    <td align="center" valign="top" width="150">
-      <img src="assets/svg/mascot.svg" width="140" height="140" alt="Mascot"/>
-    </td>
-    <td valign="top" width="20">
-      <br/>
-    </td>
-    <td valign="top">
-I'm **Agene Sunday Okoh**, a freelance software engineer and fellow of the **Learn2Earn Nigeria (L2E)** programme, Otukpo Campus. I work AI-native: I use AI as leverage to design, build and ship dependable software, with **Go** as my main language and Python, TypeScript, React and Rust alongside it.
-
-I like building tools that people actually use: learning platforms for fellow learners, marketplaces for farmers, and command-line utilities written from scratch. I also hold a B.A. in Philosophy, which is where my habit of breaking problems down before writing code comes from.
-
-<br/>
-
-```go
-package main
-
-import "fmt"
-
-type SolutionsArchitect struct {
-	Name        string
-	Role        string
-	Location    string
-	EngineStack []string
-	Philosophy  string
-}
-
-func (s SolutionsArchitect) Deploy() {
-	fmt.Printf("%s | %s | %s\n", s.Name, s.Role, s.Location)
-	fmt.Println(s.Philosophy)
-}
-
-func main() {
-	me := SolutionsArchitect{
-		Name:        "Agene Sunday Okoh",
-		Role:        "AI-Native Full-Stack Solutions Engineer",
-		Location:    "Nigeria",
-		EngineStack: []string{"Go", "Python", "TypeScript", "Rust", "Docker", "Redis"},
-		Philosophy:  "Build resilient, production-grade pipelines that deliver absolute leverage.",
-	}
-	me.Deploy()
-}
-```
-
-<br/>
-    </td>
-  </tr>
-</table>
+<table><tr>
+<td width="320" valign="top"><img src="assets/svg/mascot.svg" width="300" alt="mascot"/></td>
+<td valign="top">
+<b>Agene Sunday Okoh</b> — freelance software engineer and fellow of the <b>Learn2Earn Nigeria (L2E)</b> programme, Otukpo Campus.<br/><br/>
+I work AI-native: I use AI to design, build and ship dependable software. Core stack: <font color="#10b981">Go</font> · <font color="#3b82f6">Python</font> · <font color="#3178c6">TypeScript</font> · <font color="#61dafb">React</font> · <font color="#dea584">Rust</font> · <font color="#2496ed">Docker</font> · <font color="#d82c2f">Redis</font>.<br/><br/>
+I build tools people actually use: learning platforms, farmer marketplaces, and command-line utilities written from scratch. I also hold a B.A. in Philosophy — the source of my habit of decomposing problems before writing code.
+</td>
+</tr></table>
 
 <br/>
 
