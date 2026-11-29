@@ -27,7 +27,7 @@
     ASCII Art Engine
     <animate attributeName="fill" values="#10b981;#064e3b;#10b981" dur="3s" repeatCount="indefinite"/>
   </text>
-  <!-- Description -->
+  <!-- 3-line description with fade -->
   <text x="50" y="85" font-family="Segoe UI, system-ui, -apple-serif, sans-serif" font-size="14" fill="#cbd5e1">
     CLI and web tool that renders styled ASCII art from text.
     <animate attributeName="opacity" values="0.8;1" dur="2s" begin="0.5s" repeatCount="indefinite"/>
@@ -35,19 +35,18 @@
   <!-- Floating terminal icon -->
   <g transform="translate(50, 130)">
     <text x="0" y="20" fill="#10b981" font-family="Courier New, monospace" font-size="24"> >_ </text>
-    <animateTransform attributeName="transform" type="translate" values="0,0; -5,0; 5,0; 0,0" dur="2s" repeatCount="indefinite" begin="0s"/>
   </g>
   <!-- Tech pills -->
-  <g transform="translate(50, 175)">
+  <g transform="translate(50, 170)">
     <rect x="0" y="0" width="45" height="22" rx="3" fill="#10b981"/>
     <text x="22.5" y="16" font-family="Courier New, monospace" font-size="11" fill="#fff" text-anchor="middle">Go</text>
   </g>
-  <g transform="translate(110, 175)">
-    <rect x="0" y="0" width="45" height="22" rx="3" fill="#064e3b"/>
+  <g transform="translate(110, 170)">
+    <rect x="0" y="0" width="45" height="22" rx="3" fill="#3b82f6"/>
     <text x="22.5" y="16" font-family="Courier New, monospace" font-size="11" fill="#fff" text-anchor="middle">HTTP</text>
   </g>
-  <g transform="translate(170, 175)">
+  <g transform="translate(170, 170)">
     <rect x="0" y="0" width="50" height="22" rx="3" fill="#10b981"/>
-    <text x="25" y="16" font-family="Courier New, monospace" font-size="11" fill="#fff" text-anchor="middle">CLI</text>
+    <text x="25" y="16" font-family="Courier New, monospace" font-size="11" fill="#fff" text-anchor="middle">CLI Tool</text>
   </g>
 </svg>

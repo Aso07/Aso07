@@ -1,39 +1,64 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300" role="img" aria-label="Cartoon developer mascot">
-  <title>Cartoon developer mascot</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400">
+  <defs>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  
   <!-- Background -->
-  <rect width="300" height="300" fill="#0f172a"/>
-  <!-- Chair -->
-  <rect x="50" y="220" width="200" height="30" rx="5" fill="#334155"/>
-  <!-- Desk -->
-  <rect x="50" y="130" width="200" height="30" rx="5" fill="#334155"/>
-  <!-- Monitor -->
-  <rect x="100" y="80" width="100" height="70" rx="5" fill="#000000"/>
-  <rect x="100" y="80" width="100" height="70" rx="5" stroke="#334155" stroke-width="1"/>
-  <!-- Holographic Globe -->
-  <circle cx="150" cy="130" r="20" fill="#06b6d4">
-    <animateTransform attributeName="transform" type="rotate" values="0 150 130; 360 150 130" dur="10s" repeatCount="indefinite"/>
-    <!-- Grid ellipses inside globe -->
-    <ellipse cx="100" cy="100" rx="30" ry="15" fill="none" stroke="#f59e0b" stroke-width="1">
-      <animateTransform attributeName="transform" type="rotate" values="0 100 100; 360 100 100" dur="8s" repeatCount="indefinite" begin="-2s"/>
-    </ellipse>
-    <ellipse cx="200" cy="160" rx="35" ry="20" fill="none" stroke="#f59e0b" stroke-width="1">
-      <animateTransform attributeName="transform" type="rotate" values="0 200 160; 360 200 160" dur="12s" repeatCount="indefinite" begin="-1s"/>
-    </ellipse>
-  </circle>
-  <!-- Character Head: circle -->
-  <circle cx="150" cy="70" r="40" fill="#fbbf24"/>
-  <!-- Hair: simple lines and arcs on top -->
-  <path d="M100 50 L150 10 L200 50" stroke="#6d28d9" stroke-width="8" fill="none" stroke-linecap="round"/>
-  <path d="M150 5 Q 150 0 150 5 Z" fill="#6d28d9"/>
-  <!-- Headphones: two rects + top arc -->
-  <rect x="80" y="65" width="30" height="8" fill="#06b6d4"/>
-  <rect x="170" y="65" width="30" height="8" fill="#06b6d4"/>
-  <path d="M80 55 Q 150 30 220 55" stroke="#06b6d4" stroke-width="3" fill="none"/>
-  <!-- Body: purple hoodie -->
-  <path d="M100 140 L200 140 L200 200 L100 200 Z" fill="#6d28d9"/>
-  <!-- Animation: hover Y-axis -->
-  <g transform="translate(150 150)">
+  <rect width="400" height="300" fill="#0f172a" rx="16"/>
+  
+  <g>
     <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="3s" repeatCount="indefinite"/>
+    
+    <!-- Chair -->
+    <path d="M 80 250 L 80 280 L 120 280 L 120 250 Z" fill="#06b6d4"/>
+    <path d="M 70 200 L 90 200 L 90 250 L 70 250 Z" fill="#0891b2"/>
+    
+    <!-- Desk -->
+    <rect x="50" y="220" width="300" height="15" rx="4" fill="#374151"/>
+    <rect x="70" y="235" width="10" height="50" fill="#1f2937"/>
+    <rect x="320" y="235" width="10" height="50" fill="#1f2937"/>
+    
+    <!-- Monitor -->
+    <rect x="150" y="140" width="120" height="80" rx="6" fill="#111827" stroke="#4b5563" stroke-width="4"/>
+    <rect x="155" y="145" width="110" height="70" fill="#0f172a"/>
+    <rect x="190" y="220" width="40" height="10" fill="#4b5563"/>
+    <rect x="170" y="230" width="80" height="5" rx="2" fill="#6b7280"/>
+    
+    <!-- Holographic Globe -->
+    <g transform="translate(210, 180)">
+      <circle cx="0" cy="0" r="25" fill="none" stroke="#06b6d4" stroke-width="2" filter="url(#glow)">
+        <animate attributeName="opacity" values="0.6;1;0.6" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <ellipse cx="0" cy="0" rx="25" ry="10" fill="none" stroke="#10b981" stroke-width="1.5">
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="4s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="0" cy="0" rx="10" ry="25" fill="none" stroke="#10b981" stroke-width="1.5">
+        <animateTransform attributeName="transform" type="rotate" values="0;-360" dur="4s" repeatCount="indefinite"/>
+      </ellipse>
+      <circle cx="0" cy="0" r="5" fill="#ffffff" filter="url(#glow)"/>
+    </g>
+    
+    <!-- Character Body (Purple Hoodie) -->
+    <path d="M 100 220 Q 100 170 130 170 L 130 220 Z" fill="#6d28d9"/>
+    
+    <!-- Head -->
+    <circle cx="115" cy="150" r="25" fill="#fbbf24"/>
+    
+    <!-- Purple Hair -->
+    <path d="M 90 150 Q 90 120 115 120 Q 140 120 140 150 Q 140 170 130 180 L 100 180 Q 90 170 90 150 Z" fill="#6d28d9"/>
+    <path d="M 90 150 Q 80 170 85 190 L 95 180 Z" fill="#6d28d9"/>
+    
+    <!-- Headphones -->
+    <path d="M 95 140 Q 115 110 135 140" fill="none" stroke="#1f2937" stroke-width="5"/>
+    <rect x="90" y="135" width="12" height="20" rx="4" fill="#374151"/>
+    <rect x="128" y="135" width="12" height="20" rx="4" fill="#374151"/>
+    
+    <!-- Arms -->
+    <path d="M 110 180 Q 130 200 150 205" fill="none" stroke="#6d28d9" stroke-width="10" stroke-linecap="round">
+      <animate attributeName="d" values="M 110 180 Q 130 200 150 205; M 110 180 Q 130 195 150 205; M 110 180 Q 130 200 150 205" dur="0.4s" repeatCount="indefinite"/>
+    </path>
   </g>
 </svg>
