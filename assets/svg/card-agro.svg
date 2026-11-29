@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="180" viewBox="0 0 380 180" role="img" aria-labelledby="t d">
+  <title id="t">AGRO-SHIELD: Farmer & Buyer Marketplace</title>
+  <desc id="d">Marketplace connecting farmers with buyers, AI crop diagnosis.</desc>
+  <defs>
+    <!-- Green/lime gradient background -->
+    <linearGradient id="gradAgr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22C55E"/>
+      <stop offset="1" stop-color="#84CC16"/>
+    </linearGradient>
+    <filter id="glowAgr">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- Background rounded rect -->
+  <rect x="0" y="0" width="380" height="180" rx="12" fill="url(#gradAgr)"/>
+  <!-- Animated glowing border -->
+  <rect x="0.5" y="0.5" width="379" height="179" rx="11.5" fill="none" stroke="#22C55E" stroke-width="2">
+    <animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="4s" repeatCount="indefinite"/>
+  </rect>
+  <!-- Floating project icon (green circle) -->
+  <g transform="translate(30, 30)">
+    <circle cx="0" cy="0" r="16" fill="#F8FAFC" stroke="#22C55E" stroke-width="2"/>
+    <animateTransform attributeName="transform" type="translate" values="0,0; -8,0; 8,0; 0,0" dur="3s" repeatCount="indefinite"/>
+  </g>
+  <!-- Project name - green text -->
+  <text x="60" y="40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#22C55E">
+    AGRO-SHIELD: Farmer & Buyer Marketplace
+    <animate attributeName="opacity" values="1;0.95;1" dur="2s" repeatCount="indefinite"/>
+  </text>
+  <!-- 1-line description -->
+  <text x="60" y="70" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#64748B">
+    Marketplace connecting farmers directly with buyers. AI assistant for crop diagnosis.
+    <animate attributeName="opacity" values="0.8;1" dur="3s" begin="0.5s" repeatCount="indefinite"/>
+  </text>
+  <!-- Tech stack pills -->
+  <g transform="translate(60, 110)">
+    <rect x="0" y="0" width="50" height="18" rx="4" fill="#22C55E"/>
+    <text x="25" y="14" font-family="Courier New, monospace" font-size="9" fill="#F8FAFC" text-anchor="middle">Go</text>
+  </g>
+  <g transform="translate(120, 110)">
+    <rect x="0" y="0" width="50" height="18" rx="4" fill="#84CC16"/>
+    <text x="25" y="14" font-family="Courier New, monospace" font-size="9" fill="#F8FAFC" text-anchor="middle">SQLite</text>
+  </g>
+  <g transform="translate(190, 110)">
+    <rect x="0" y="0" width="50" height="18" rx="4" fill="#22C55E"/>
+    <text x="25" y="14" font-family="Courier New, monospace" font-size="9" fill="#F8FAFC" text-anchor="middle">Leaflet</text>
+  </g>
+</svg>
