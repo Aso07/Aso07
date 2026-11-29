@@ -1,58 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300" role="img" aria-label="Cartoon developer character">
-  <title>Cartoon developer character</title>
-  <defs>
-    <!-- Glow filter -->
-    <filter id="glow">
-      <feGaussianBlur stdDeviation="2" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-  </defs>
-  <!-- Dark navy background -->
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300" role="img" aria-label="Cartoon developer mascot">
+  <title>Cartoon developer mascot</title>
+  <!-- Background -->
   <rect width="300" height="300" fill="#0f172a"/>
-  <!-- Head -->
-  <circle cx="150" cy="80" r="50" fill="#1e293b"/>
-  <!-- Hair (purple) -->
-  <path d="M150 40 C 150 20 100 10 150 10 C 200 10 250 20 250 40 C 250 60 250 80 150 80 C 100 80 50 60 50 40 Z" fill="#6d28d9"/>
-  <!-- Hair highlights -->
-  <path d="M150 35 Q 130 30 110 38 M150 35 Q 170 30 170 38" stroke="#fff" stroke-width="1" fill="none"/>
-  <!-- Ears -->
-  <circle cx="130" cy="90" r="8" fill="#1e293b"/>
-  <circle cx="170" cy="90" r="8" fill="#1e293b"/>
-  <!-- Face -->
-  <circle cx="150" cy="110" r="50" fill="#e2e8f0"/>
-  <!-- Eyes -->
-  <circle cx="130" cy="110" r="8" fill="#1e293b"/>
-  <circle cx="170" cy="110" r="8" fill="#1e293b"/>
-  <!-- Pupils -->
-  <circle cx="130" cy="110" r="4" fill="#fff"/>
-  <circle cx="170" cy="110" r="4" fill="#fff"/>
-  <!-- Nose -->
-  <circle cx="150" cy="125" r="5" fill="#64748b"/>
-  <!-- Mouth -->
-  <path d="M140 135 Q 150 145 160 135" stroke="#64748b" stroke-width="2" fill="none"/>
-  <!-- Headphones -->
-  <line x1="80" y1="95" x2="70" y2="110" stroke="#06b6d4" stroke-width="3" fill="none"/>
-  <line x1="220" y1="95" x2="230" y2="110" stroke="#06b6d4" stroke-width="3" fill="none"/>
-  <ellipse cx="70" cy="95" r="8" fill="#06b6d4"/>
-  <ellipse cx="230" cy="95" r="8" fill="#06b6d4"/>
+  <!-- Chair -->
+  <rect x="50" y="220" width="200" height="30" rx="5" fill="#334155"/>
   <!-- Desk -->
-  <rect x="50" y="220" width="200" height="30" rx="5" fill="#1e293b"/>
-  <!-- Keyboard -->
-  <rect x="80" y="225" width="160" height="15" fill="#3b82f6"/>
+  <rect x="50" y="130" width="200" height="30" rx="5" fill="#334155"/>
   <!-- Monitor -->
-  <rect x="100" y="80" width="100" height="80" rx="10" fill="#1e293b" filter="url(#glow)"/>
-  <!-- Globe on monitor -->
-  <g transform="translate(150 130)">
-    <circle r="20" fill="#06b6d4"/>
+  <rect x="100" y="80" width="100" height="70" rx="5" fill="#000000"/>
+  <rect x="100" y="80" width="100" height="70" rx="5" stroke="#334155" stroke-width="1"/>
+  <!-- Holographic Globe -->
+  <circle cx="150" cy="130" r="20" fill="#06b6d4">
     <animateTransform attributeName="transform" type="rotate" values="0 150 130; 360 150 130" dur="10s" repeatCount="indefinite"/>
-    <!-- Globe lines -->
-    <path d="M150 100 Q 100 150 200 150 M150 100 Q 200 50 250 100" stroke="#f59e0b" stroke-width="2" fill="none"/>
-  </g>
-  <!-- Hands -->
-  <path d="M150 150 Q 130 160 110 150 M150 150 Q 170 160 190 150" stroke="#06b6d4" stroke-width="3" fill="none"/>
-  <!-- Gentle hovering animation -->
+    <!-- Grid ellipses inside globe -->
+    <ellipse cx="100" cy="100" rx="30" ry="15" fill="none" stroke="#f59e0b" stroke-width="1">
+      <animateTransform attributeName="transform" type="rotate" values="0 100 100; 360 100 100" dur="8s" repeatCount="indefinite" begin="-2s"/>
+    </ellipse>
+    <ellipse cx="200" cy="160" rx="35" ry="20" fill="none" stroke="#f59e0b" stroke-width="1">
+      <animateTransform attributeName="transform" type="rotate" values="0 200 160; 360 200 160" dur="12s" repeatCount="indefinite" begin="-1s"/>
+    </ellipse>
+  </circle>
+  <!-- Character Head: circle -->
+  <circle cx="150" cy="70" r="40" fill="#fbbf24"/>
+  <!-- Hair: simple lines and arcs on top -->
+  <path d="M100 50 L150 10 L200 50" stroke="#6d28d9" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M150 5 Q 150 0 150 5 Z" fill="#6d28d9"/>
+  <!-- Headphones: two rects + top arc -->
+  <rect x="80" y="65" width="30" height="8" fill="#06b6d4"/>
+  <rect x="170" y="65" width="30" height="8" fill="#06b6d4"/>
+  <path d="M80 55 Q 150 30 220 55" stroke="#06b6d4" stroke-width="3" fill="none"/>
+  <!-- Body: purple hoodie -->
+  <path d="M100 140 L200 140 L200 200 L100 200 Z" fill="#6d28d9"/>
+  <!-- Animation: hover Y-axis -->
   <g transform="translate(150 150)">
-    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-8; 0,0" dur="4s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="3s" repeatCount="indefinite"/>
   </g>
 </svg>

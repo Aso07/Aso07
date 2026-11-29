@@ -15,14 +15,18 @@
 
 ## About Me
 
-<table><tr>
-<td width="320" valign="top"><img src="assets/svg/mascot.svg" width="300" alt="mascot"/></td>
-<td valign="top">
+<table align="center" width="100%">
+  <tr>
+    <td width="30%" valign="middle" style="padding: 20px;">
+      <img src="assets/svg/mascot.svg" width="100%" alt="Mascot"/>
+    </td>
+    <td width="70%" valign="middle" style="padding: 20px;">
 <b>Agene Sunday Okoh</b> — freelance software engineer and fellow of the <b>Learn2Earn Nigeria (L2E)</b> programme, Otukpo Campus.<br/><br/>
 I work AI-native: I use AI to design, build and ship dependable software. Core stack: <font color="#10b981">Go</font> · <font color="#3b82f6">Python</font> · <font color="#3178c6">TypeScript</font> · <font color="#61dafb">React</font> · <font color="#dea584">Rust</font> · <font color="#2496ed">Docker</font> · <font color="#d82c2f">Redis</font>.<br/><br/>
 I build tools people actually use: learning platforms, farmer marketplaces, and command-line utilities written from scratch. I also hold a B.A. in Philosophy — the source of my habit of decomposing problems before writing code.
 </td>
-</tr></table>
+  </tr>
+</table>
 
 <br/>
 
