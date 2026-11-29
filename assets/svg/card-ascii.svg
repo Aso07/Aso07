@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="220" viewBox="0 0 500 220" role="img" aria-labelledby="t d">
+  <title id="t">ASCII Art Engine</title>
+  <desc id="d">CLI and web tool that renders styled ASCII art from text. Built from scratch with Go.</desc>
+  <defs>
+    <!-- Terminal gradient -->
+    <linearGradient id="gradTerminal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#10b981"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+    <!-- Border glow filter -->
+    <filter id="borderGlow">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- Glassmorphic background -->
+  <rect x="0" y="0" width="500" height="220" rx="16" fill="#0f172a" opacity="0.8"/>
+  <!-- Animated glowing border -->
+  <rect x="0.5" y="0.5" width="499" height="219" rx="15.5" fill="none" stroke="#10b981" stroke-width="2">
+    <animate attributeName="stroke-opacity" values="0.4;1;0.4" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <!-- Title with color-shift -->
+  <text x="50" y="45" font-family="Courier New, monospace" font-size="28" font-weight="700" fill="#10b981">
+    ASCII Art Engine
+    <animate attributeName="fill" values="#10b981;#3b82f6;#10b981" dur="3s" repeatCount="indefinite"/>
+  </text>
+  <!-- Description -->
+  <text x="50" y="85" font-family="Courier New, monospace" font-size="14" fill="#cbd5e1">
+    CLI and web tool that renders styled ASCII art from text. Built from scratch with Go.
+    <animate attributeName="opacity" values="0.8;1" dur="2s" begin="0.5s" repeatCount="indefinite"/>
+  </text>
+  <!-- Floating terminal icon -->
+  <g transform="translate(50, 130)">
+    <text x="0" y="20" fill="#10b981" font-family="Courier New, monospace" font-size="32"> >_ </text>
+  </g>
+  <!-- Tech pills -->
+  <g transform="translate(50, 175)">
+    <rect x="0" y="0" width="40" height="22" rx="3" fill="#10b981"/>
+    <text x="20" y="16" font-family="Courier New, monospace" font-size="11" fill="#fff" text-anchor="middle">Go</text>
+  </g>
+  <g transform="translate(110, 175)">
+    <rect x="0" y="0" width="45" height="22" rx="3" fill="#3b82f6"/>
+    <text x="22.5" y="16" font-family="Courier New, monospace" font-size="11" fill="#fff" text-anchor="middle">HTTP</text>
+  </g>
+  <g transform="translate(175, 175)">
+    <rect x="0" y="0" width="55" height="22" rx="3" fill="#06b6d4"/>
+    <text x="27.5" y="16" font-family="Courier New, monospace" font-size="11" fill="#fff" text-anchor="middle">CLI Tool</text>
+  </g>
+</svg>

@@ -65,6 +65,9 @@ I build tools people actually use: learning platforms, farmer marketplaces, and 
     <td align="center"><img src="assets/svg/card-devquest.svg" width="500" height="220" alt="DevQuest"/></td>
     <td align="center"><img src="assets/svg/card-campusflow.svg" width="500" height="220" alt="CampusFlow"/></td>
   </tr>
+  <tr>
+    <td align="center" colspan="2"><img src="assets/svg/card-ascii.svg" width="500" height="220" alt="ASCII Art Engine"/></td>
+  </tr>
 </table>
 
 <br/>
