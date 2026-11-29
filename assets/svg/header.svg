@@ -1,30 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="t d">
   <title id="t">Agene Sunday Okoh</title>
   <desc id="d">AI-Native Full-Stack Solutions Engineer</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#06130E"/>
-      <stop offset="1" stop-color="#0C2B22"/>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#0A1F18"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#F5C451"/>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#10B981"/>
       <stop offset="1" stop-color="#34D399"/>
     </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#123A2E" stroke-width="1"/>
-    </pattern>
   </defs>
-  <rect width="1200" height="260" rx="16" fill="url(#bg)"/>
-  <rect width="1200" height="260" rx="16" fill="url(#grid)" opacity="0.6"/>
+  <!-- Background Frosted Rect -->
+  <rect width="1200" height="260" rx="16" fill="url(#bgGrad)"/>
+  <!-- Moving highlight pulse (SMIL) -->
+  <rect x="0" y="0" width="1200" height="260" rx="16" fill="url(#accentGrad)">
+    <animate attributeName="opacity" values="0.6;0.3;0.6" dur="4s" repeatCount="indefinite"/>
+  </rect>
+  <!-- Name -->
   <text x="80" y="110" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="54"
-        font-weight="700" letter-spacing="2" fill="url(#accent)">AGENE SUNDAY OKOH</text>
+        font-weight="700" letter-spacing="2" fill="#F8FAFC">AGENE SUNDAY OKOH</text>
+  <!-- Role -->
   <text x="82" y="158" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22"
         fill="#D1E7DD">AI-Native Full-Stack Solutions Engineer</text>
+  <!-- Tagline -->
   <text x="82" y="190" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18"
         fill="#8FB5A6">Go · Python · TypeScript · Rust · Docker · Redis</text>
-  <rect x="82" y="212" width="260" height="3" rx="1.5" fill="url(#accent)"/>
-  <path d="M980 50 L1042 73 V136 C1042 176 1013 200 980 212 C947 200 918 176 918 136 V73 Z"
-        fill="#0A1F18" stroke="url(#accent)" stroke-width="3"/>
-  <path d="M950 132 L972 154 L1012 108" fill="none" stroke="#34D399" stroke-width="7"
-        stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Accent bar -->
+  <rect x="82" y="212" width="260" height="3" fill="#10B981"/>
 </svg>
